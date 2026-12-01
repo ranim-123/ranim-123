@@ -40,16 +40,7 @@ Building across web, mobile, and systems — from responsive UIs and APIs down t
 
 ---
 
-## 📌 Featured Projects
 
-<!-- Replace these placeholders with 2–3 of your best repositories -->
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Project 1](https://github.com/ranim-123)** | *Short 1-line description of what it does and the problem it solves.* | `Next.js` `TypeScript` `PostgreSQL` |
-| **[Project 2](https://github.com/ranim-123)** | *Short 1-line description of what it does and the problem it solves.* | `Flutter` `Dart` `Node.js` |
-
----
 
 ## 📊 GitHub Activity
 
