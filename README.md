@@ -6,6 +6,7 @@
 
 Building across web, mobile, and systems — from responsive UIs and APIs down to databases and low-level code.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://newportfolio-alpha-eight.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-ranim--123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ranim-123)
 <!-- Optional: uncomment and add your links
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-USERNAME)
@@ -19,6 +20,7 @@ Building across web, mobile, and systems — from responsive UIs and APIs down t
 ## 🚀 About Me
 
 - 🎓 **Computer Science student** focused on turning theory into real, working software.
+- 🌐 **Portfolio** — explore my projects and skills at [newportfolio-alpha-eight.vercel.app](https://newportfolio-alpha-eight.vercel.app).
 - 💻 **End-to-end builder** — comfortable working with web frameworks (Next.js, React, Node.js), cross-platform mobile (Flutter), and polyglot databases (PostgreSQL, Oracle, MongoDB, Cassandra, Neo4j, Redis).
 - ⚙️ **Curious under the hood** — exploring lower-level programming (C++, Assembly) and database internals alongside modern app development.
 - 🌱 **Always iterating** — learning by shipping projects, breaking things, and refining clean code.
